@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avanish Kumar - Android Developer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+
+<div id="toast" class="toast"></div>
+<body>
+
+<div id="loader">
+  <div class="loader-logo">AK</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<nav>
+  <a class="logo" href="#"><div class="logo-box">AK</div>&nbsp;Avanish Kumar</a>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#portfolio" class="active">Portfolio</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#">Blog</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="#" onclick="openModal();return false;">Get in Touch</a>
+</nav>
+
+<div class="enquire-sidebar">
+  <div class="enquire-btn" onclick="openModal()">Enquire Now</div>
+</div>
+
+<a class="whatsapp-btn" href="https://wa.me/" target="_blank" title="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 32 32" fill="white"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.48.69 4.8 1.88 6.78L3 29l6.36-1.84A13 13 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 24c-2.18 0-4.22-.6-5.96-1.64l-.42-.25-4.36 1.26 1.27-4.26-.28-.44A11 11 0 1 1 27 16c0 6.07-4.93 11-11 11zm6.01-8.3c-.33-.17-1.95-.96-2.25-1.07-.3-.11-.52-.17-.74.17-.22.33-.85 1.07-1.04 1.29-.19.22-.38.25-.71.08-.33-.17-1.39-.51-2.65-1.63-.98-.87-1.64-1.94-1.83-2.27-.19-.33-.02-.51.14-.67.15-.15.33-.38.5-.58.17-.19.22-.33.33-.55.11-.22.06-.42-.03-.58-.08-.17-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56-.19-.01-.41-.01-.63-.01-.22 0-.58.08-.88.42-.3.33-1.15 1.12-1.15 2.73s1.18 3.17 1.34 3.39c.17.22 2.32 3.54 5.62 4.97.79.34 1.4.54 1.88.69.79.25 1.51.22 2.08.13.63-.09 1.95-.8 2.22-1.57.28-.77.28-1.43.19-1.57-.08-.14-.3-.22-.63-.39z"/></svg>
+</a>
+
+<div class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="blob"></div><div class="blob"></div><div class="blob"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><div class="pulse-dot"></div> Available for Projects</div>
+    <h1>My <span>Portfolio</span></h1>
+    <p>Discover my latest Android & Flutter projects — building powerful mobile apps that help businesses grow through innovative technology.</p>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num" data-count="11">0</div><div class="stat-label">Projects</div></div>
+      <div class="stat"><div class="stat-num" data-count="5">0</div><div class="stat-label">UHBVN Apps</div></div>
+      <div class="stat"><div class="stat-num" data-count="5">0</div><div class="stat-label">Years Exp</div></div>
+      <div class="stat"><div class="stat-num" data-count="10">0</div><div class="stat-label">Happy Clients</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER -->
+<section class="filter-section" id="portfolio">
+  <div class="filter-label">Filter by Category</div>
+  <div class="filter-tabs">
+    <button class="tab-btn active" onclick="filterProjects('all',this)">All Projects</button>
+    <button class="tab-btn" onclick="filterProjects('android',this)">Android</button>
+    <button class="tab-btn" onclick="filterProjects('kotlin',this)">Kotlin</button>
+    <button class="tab-btn" onclick="filterProjects('flutter',this)">Flutter</button>
+    <button class="tab-btn" onclick="filterProjects('java',this)">Java</button>
+    <button class="tab-btn" onclick="filterProjects('firebase',this)">Firebase</button>
+    <button class="tab-btn" onclick="filterProjects('api',this)">API Integration</button>
+    <button class="tab-btn" onclick="filterProjects('uhbvn',this)">UHBVN</button>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects-section">
+  <div class="section-title">My <span>Work</span></div>
+  <div class="projects-grid" id="projectsGrid">
+
+    <div class="project-card" data-cat="android kotlin firebase">
+      <div class="card-img" style="background:linear-gradient(135deg,#1565C0,#42A5F5);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24C14.97 8.29 13.54 8 12 8s-2.97.29-4.47.91L5.65 5.67c-.18-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85L6.4 9.48C3.3 11.25 1.28 14.44 1 18h22c-.28-3.56-2.3-6.75-5.4-8.52zM7 15c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm10 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></svg>
+        <span class="card-badge">Android</span>
+      </div>
+      <div class="card-body">
+        <h3>Eazly E-Commerce Android App</h3>
+        <p>Full-featured shopping app with product listings, cart, real-time order tracking and seamless payments.</p>
+        <div class="card-tags"><span class="tag">Kotlin</span><span class="tag">Firebase</span><span class="tag">MVVM</span><span class="tag">Retrofit</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="https://play.google.com/store/apps/details?id=com.erspl.erspl&hl=en_IN" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg1" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg1)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="android kotlin api">
+      <div class="card-img" style="background:linear-gradient(135deg,#0D47A1,#26C6DA);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 3a3 3 0 1 1-3 3 3 3 0 0 1 3-3zm0 14.2a7.2 7.2 0 0 1-6-3.22c.03-2 4-3.1 6-3.1s5.97 1.1 6 3.1a7.2 7.2 0 0 1-6 3.22z"/></svg>
+        <span class="card-badge">Healthcare</span>
+      </div>
+      <div class="card-body">
+        <h3>Eazly SELLER Mobile App</h3>
+        <p>Doctor-patient connection app with appointment booking, health records and smart consultation features.</p>
+        <div class="card-tags"><span class="tag">Kotlin</span><span class="tag">REST API</span><span class="tag">Room DB</span><span class="tag">Coroutines</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="https://play.google.com/store/apps/details?id=com.erspl.ceo&hl=en_IN" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg2" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg2)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="android java firebase">
+      <div class="card-img" style="background:linear-gradient(135deg,#1976D2,#66BB6A);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.89 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z"/></svg>
+        <span class="card-badge">Food & Delivery</span>
+      </div>
+      <div class="card-body">
+        <h3>Afiato - Seamless Shopping App</h3>
+        <p>Restaurant discovery and ordering app with live delivery tracking, push notifications and Razorpay integration.</p>
+        <div class="card-tags"><span class="tag">Java</span><span class="tag">Google Maps</span><span class="tag">FCM</span><span class="tag">Glide</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="https://play.google.com/store/apps/details?id=com.afiato&hl=en_IN" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg3" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg3)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="android kotlin api">
+      <div class="card-img" style="background:linear-gradient(135deg,#283593,#7E57C2);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+        <span class="card-badge">Productivity</span>
+      </div>
+      <div class="card-body">
+        <h3>JobLinker Mobile App</h3>
+        <p>Smart productivity app with scheduling, reminders, team collaboration and analytics dashboard.</p>
+        <div class="card-tags"><span class="tag">Kotlin</span><span class="tag">WorkManager</span><span class="tag">LiveData</span><span class="tag">Hilt</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="https://play.google.com/store/apps/details?id=com.joblinker&hl=en_IN" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg4" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg4)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="android kotlin firebase">
+      <div class="card-img" style="background:linear-gradient(135deg,#1565C0,#EF5350);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-8 2.75c1.24 0 2.25 1.01 2.25 2.25S13.24 11.25 12 11.25 9.75 10.24 9.75 9 10.76 6.75 12 6.75zM17 17H7v-.75c0-1.67 3.33-2.5 5-2.5s5 .83 5 2.5V17z"/></svg>
+        <span class="card-badge">Social</span>
+      </div>
+      <div class="card-body">
+        <h3>Social Networking App</h3>
+        <p>Real-time social platform with posts, stories, messaging and media sharing via Firebase Realtime DB.</p>
+        <div class="card-tags"><span class="tag">Kotlin</span><span class="tag">Firebase</span><span class="tag">Jetpack</span><span class="tag">ExoPlayer</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="YOUR_SOCIAL_LINK" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg5" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg5)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="android java api">
+      <div class="card-img" style="background:linear-gradient(135deg,#00695C,#1565C0);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-4h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg>
+        <span class="card-badge">Finance</span>
+      </div>
+      <div class="card-body">
+        <h3>Finance Tracker App</h3>
+        <p>Personal finance app with expense tracking, budgets, charts and bank API sync for smart insights.</p>
+        <div class="card-tags"><span class="tag">Java</span><span class="tag">MPAndroidChart</span><span class="tag">SQLite</span><span class="tag">OkHttp</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="YOUR_FINANCE_LINK" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg6" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg6)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- UHBVN App -->
+    <div class="project-card" data-cat="android uhbvn kotlin api">
+      <div class="card-img" style="background:linear-gradient(135deg,#0D47A1,#1976D2);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+        <span class="card-badge">UHBVN</span>
+      </div>
+      <div class="card-body">
+        <h3>Inspection UHBVN</h3>
+        <p>Official Uttar Haryana Bijli Vitran Nigam consumer app — bill payment, complaint registration and service requests.</p>
+        <div class="card-tags"><span class="tag">Kotlin</span><span class="tag">REST API</span><span class="tag">MVVM</span><span class="tag">Payment Gateway</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="https://play.google.com/store/apps/details?id=com.gws.uhbvn&hl=en_IN" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg7" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg7)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- LL1 Report -->
+    <div class="project-card" data-cat="android uhbvn flutter api">
+      <div class="card-img" style="background:linear-gradient(135deg,#1565C0,#00897B);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+        <span class="card-badge">UHBVN</span>
+      </div>
+      <div class="card-body">
+        <h3>LL1 Report</h3>
+        <p>Field reporting app for UHBVN line staff — real-time line loss data entry, feeder-wise reporting and supervisor sync.</p>
+        <div class="card-tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">REST API</span><span class="tag">PDF Export</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="YOUR_LL1_LINK" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg8" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg8)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- PM Solar -->
+    <div class="project-card" data-cat="android uhbvn flutter firebase">
+      <div class="card-img" style="background:linear-gradient(135deg,#E65100,#1565C0);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.79 1.42-1.41zM4 10.5H1v2h3v-2zm9-9.95h-2V3.5h2V.55zm7.45 3.91l-1.41-1.41-1.79 1.79 1.41 1.41 1.79-1.79zm-3.21 13.7l1.79 1.8 1.41-1.41-1.8-1.79-1.4 1.4zM20 10.5v2h3v-2h-3zm-8-5c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm-1 16.95h2V19.5h-2v2.95zm-7.45-3.91l1.41 1.41 1.79-1.8-1.41-1.41-1.79 1.8z"/></svg>
+        <span class="card-badge">UHBVN</span>
+      </div>
+      <div class="card-body">
+        <h3>PM Solar</h3>
+        <p>PM Kusum Solar scheme app — solar connection applications, status tracking and field inspection reports for UHBVN.</p>
+        <div class="card-tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Firebase</span><span class="tag">Google Maps</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="YOUR_PMSOLAR_LINK" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg9" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg9)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Visitero -->
+    <div class="project-card" data-cat="android uhbvn flutter api">
+      <div class="card-img" style="background:linear-gradient(135deg,#6A1B9A,#1565C0);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        <span class="card-badge">UHBVN</span>
+      </div>
+      <div class="card-body">
+        <h3>Haryana Discom Visitors</h3>
+        <p>Field visit management app for UHBVN officers — geo-tagged check-ins, daily visit logs and attendance reporting.</p>
+        <div class="card-tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">GPS Tracking</span><span class="tag">Biometric</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="https://play.google.com/store/apps/details?id=com.pragyaware.visitors&hl=en_IN" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg10" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg10)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Feeder App -->
+    <div class="project-card" data-cat="android uhbvn flutter api">
+      <div class="card-img" style="background:linear-gradient(135deg,#1565C0,#E53935);">
+        <svg width="78" height="78" viewBox="0 0 24 24" fill="rgba(255,255,255,0.28)"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+        <span class="card-badge">UHBVN</span>
+      </div>
+      <div class="card-body">
+        <h3>Haryana Discom Feeder Reading</h3>
+        <p>Electricity feeder monitoring app — real-time feeder health, fault logging, load data and substation analytics.</p>
+        <div class="card-tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">REST API</span><span class="tag">Charts</span></div>
+      </div>
+      <div class="card-footer">
+        <a class="playstore-btn" href="https://play.google.com/store/apps/details?id=com.pragyaware.feeder&hl=en_IN" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24"><defs><linearGradient id="pg11" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00b4db"/><stop offset="100%" stop-color="#0083b0"/></linearGradient></defs><path fill="url(#pg11)" d="M3 20.5v-17c0-.83 1-.13 1-.13l14 8.5-14 8.5s-1 .66-1-.87z"/></svg>
+          <div class="btn-text"><small>GET IT ON</small><span>Google Play</span></div>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ABOUT -->
+<div id="about">
+  <div class="about-section">
+    <div class="about-avatar-wrap">
+      <div class="avatar-ring"></div>
+      <div class="avatar-ring2"></div>
+      <div class="about-avatar">AK</div>
+    </div>
+    <div class="about-text">
+      <div class="about-label">About Me</div>
+      <h2>Avanish Kumar<br>Android Developer</h2>
+      <p>Passionate Android & Flutter developer with expertise in building high-performance mobile applications. I specialize in Kotlin, Java & Flutter with modern architecture patterns and seamless API integrations — including multiple live apps built for UHBVN (Uttar Haryana Bijli Vitran Nigam).</p>
+      <div class="skills-list">
+        <span class="skill-chip">Kotlin</span><span class="skill-chip">Java</span><span class="skill-chip">Flutter</span>
+        <span class="skill-chip">Dart</span><span class="skill-chip">Android SDK</span><span class="skill-chip">Jetpack Compose</span>
+        <span class="skill-chip">MVVM / MVP</span><span class="skill-chip">Firebase</span><span class="skill-chip">REST API</span>
+        <span class="skill-chip">Room Database</span><span class="skill-chip">Coroutines</span><span class="skill-chip">Hilt / Dagger</span>
+        <span class="skill-chip">Git</span><span class="skill-chip">Play Store</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="#">LinkedIn</a><a href="#">GitHub</a><a href="#">Play Store</a>
+    <a href="#" onclick="openModal();return false;">Contact</a>
+  </div>
+  <p>© 2025 <strong>Avanish Kumar</strong> — Android & Flutter Developer. All rights reserved.</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>Get in Touch ✉</h3>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <input type="text" placeholder="Your Name"/>
+    <input type="email" placeholder="Your Email"/>
+    <input type="text" placeholder="Subject"/>
+    <textarea placeholder="Your Message..."></textarea>
+    <div class="modal-btns">
+      <button class="btn-cancel" onclick="closeModal()">Cancel</button>
+      <button class="btn-submit">Send Message ✈</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
